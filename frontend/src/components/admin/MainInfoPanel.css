@@ -1,0 +1,33 @@
+.info-panel {
+  margin-top: 40px;
+  padding: 32px clamp(20px, 6vw, 72px);
+  background: #fffaf5;
+  border: 2px solid var(--border);
+  border-radius: 20px;
+  box-shadow: 0 5px 0 var(--border);
+  text-align: left;
+}
+
+.info-role { margin: 0; color: var(--muted); font-weight: 600; }
+.info-name { margin: 8px 0 28px; font-size: 2.4rem; }
+.info-label { margin: 20px 0 8px; font-weight: 700; }
+
+.info-card {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  max-width: 300px;
+  padding: 14px 20px;
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(61, 58, 55, 0.18);
+}
+
+.info-card img { width: 56px; height: 56px; object-fit: contain; }
+.info-card span { font-size: 1.8rem; font-weight: 700; }
+
+.info-card.peach { background: #fbd5c0; }
+.info-card.blue { background: #d6ecf7; }
+.info-card.yellow { background: #fdecb5; }
+
+.info-message { margin-top: 40px; text-align: center; }

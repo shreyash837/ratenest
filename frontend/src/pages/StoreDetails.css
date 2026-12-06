@@ -1,0 +1,15 @@
+.details-page { width: min(800px, 100% - 32px); margin: 0 auto; padding-bottom: 64px; text-align: center; }
+.back-link { display: block; margin-top: 24px; text-align: left; color: var(--accent); font-weight: 700; }
+.details-card { margin-top: 24px; padding: 28px; background: #fffaf5; border: 2px solid var(--border); border-radius: 20px; box-shadow: 0 5px 0 var(--border); }
+.details-average { font-size: 1.3rem; font-weight: 700; }
+
+.star-rating { display: flex; justify-content: center; gap: 8px; margin-bottom: 16px; }
+.star { border: 0; background: none; font-size: 2.8rem; color: #d9c9bb; cursor: pointer; }
+.star-filled { color: #f5a623; }
+
+.rate-button { padding: 12px 28px; background: var(--accent); color: #fff; border: 2px solid var(--border); border-radius: 999px; font: 700 1rem "Quicksand", sans-serif; cursor: pointer; }
+.rate-button:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.recent-list { list-style: none; padding: 0; }
+.recent-list li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; padding: 12px 0; border-bottom: 1px solid #e7d9cc; }
+.recent-stars { color: #f5a623; }

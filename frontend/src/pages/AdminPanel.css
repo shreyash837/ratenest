@@ -1,0 +1,11 @@
+.admin-panel {
+  width: min(1100px, 100% - 32px);
+  margin: 0 auto;
+  padding: 16px 0 64px;
+}
+
+.admin-section {
+  min-height: 60vh;
+  margin-top: 48px;
+  scroll-margin-top: 100px;
+}

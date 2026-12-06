@@ -1,0 +1,5 @@
+.stores-page { width: min(900px, 100% - 32px); margin: 0 auto; padding-bottom: 64px; }
+.stores-toolbar { display: flex; flex-wrap: wrap; gap: 12px; margin: 32px 0 24px; }
+.stores-toolbar input { flex: 1; min-width: 220px; }
+.stores-toolbar input, .stores-toolbar select { padding: 13px 16px; border: 2px solid var(--border); border-radius: 12px; background: #fff; color: var(--text); font: 600 1rem "Quicksand", sans-serif; }
+.store-list { display: flex; flex-direction: column; gap: 20px; }

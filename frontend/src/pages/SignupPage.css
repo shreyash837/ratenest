@@ -1,0 +1,7 @@
+.signup-page { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 16px; }
+.signup-card { display: flex; flex-direction: column; gap: 6px; width: min(440px, 100%); padding: 32px; background: #fffaf5; border: 2px solid var(--border); border-radius: 20px; box-shadow: 0 5px 0 var(--border); text-align: center; }
+.signup-card input, .signup-card textarea { padding: 12px 14px; border: 2px solid #d9c9bb; border-radius: 10px; background: #fff; color: var(--text); font: 500 1rem "Quicksand", sans-serif; }
+.signup-card small { min-height: 16px; color: #c62828; text-align: left; }
+.signup-card button { padding: 13px; background: var(--accent); color: #fff; border: 2px solid var(--border); border-radius: 999px; font: 700 1rem "Quicksand", sans-serif; cursor: pointer; }
+.signup-card button:disabled { opacity: 0.6; }
+.signup-card a { color: var(--accent); font-weight: 700; }

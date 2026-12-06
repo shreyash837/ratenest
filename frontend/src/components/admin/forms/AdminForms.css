@@ -1,0 +1,39 @@
+.add-options { display: flex; flex-wrap: wrap; gap: 16px; }
+
+.add-options a, .admin-form button {
+  padding: 12px 24px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: 700 1rem "Quicksand", sans-serif;
+  text-align: center;
+  text-decoration: none;
+  box-shadow: 0 4px 0 var(--border);
+  cursor: pointer;
+}
+
+.admin-form {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  width: min(480px, 100% - 32px);
+  margin: 32px auto;
+  padding: 32px;
+  background: #fffaf5;
+  border: 2px solid var(--border);
+  border-radius: 20px;
+}
+
+.admin-form input, .admin-form textarea {
+  padding: 11px 14px;
+  border: 2px solid #d9c9bb;
+  border-radius: 10px;
+  background: #fff;
+  color: var(--text);
+  font: 500 1rem "Quicksand", sans-serif;
+}
+
+.admin-form small, .admin-form p { min-height: 16px; margin: 0; color: #c62828; }
+.admin-form button:disabled { opacity: 0.6; cursor: not-allowed; }
+.admin-form > a { color: var(--text); text-align: center; margin-top: 8px; }

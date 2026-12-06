@@ -1,0 +1,45 @@
+.admin-navbar {
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--border);
+}
+
+.admin-navbar-brand {
+  font-family: "Corben", serif;
+  font-weight: 700;
+}
+
+.admin-navbar-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.admin-navbar-links a {
+  color: var(--text);
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.admin-navbar-links a:hover { color: var(--accent); }
+
+.admin-navbar-links button {
+  padding: 8px 20px;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  background: var(--accent);
+  color: #fff;
+  font: 700 1rem "Quicksand", sans-serif;
+  box-shadow: 0 3px 0 var(--border);
+  cursor: pointer;
+}

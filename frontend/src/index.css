@@ -1,0 +1,38 @@
+:root {
+  --bg: #fbf1e7;
+  --text: #1f1d1b;
+  --muted: #5f5851;
+  --accent: #ee6423;
+  --border: #3d3a37;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Quicksand", sans-serif;
+}
+
+h1, h2 { font-family: "Corben", serif; }
+
+/* Info cards used on the User and Shop panels */
+.detail-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; }
+.detail-heading { margin: 28px 0 12px; }
+
+.detail-card {
+  padding: 18px 20px;
+  border: 2px solid var(--border);
+  border-radius: 16px;
+  box-shadow: 0 5px 12px rgba(61, 58, 55, 0.15);
+  overflow-wrap: anywhere;
+}
+
+.detail-label { font-size: 0.85rem; font-weight: 700; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; }
+.detail-value { margin: 6px 0 0; font-size: 1.1rem; font-weight: 700; }
+
+.detail-card.peach { background: #fbd5c0; }
+.detail-card.blue { background: #d6ecf7; }
+.detail-card.yellow { background: #fdecb5; }

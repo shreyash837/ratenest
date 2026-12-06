@@ -1,0 +1,7 @@
+.user-panel { width: min(800px, 100% - 32px); margin: 0 auto; padding-bottom: 64px; }
+.profile-card { margin-top: 32px; padding: 32px; background: #fffaf5; border: 2px solid var(--border); border-radius: 20px; box-shadow: 0 5px 0 var(--border); overflow-wrap: anywhere; }
+.profile-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-top: 24px; }
+.profile-actions a, .profile-actions button { padding: 12px 22px; background: var(--accent); color: #fff; border: 2px solid var(--border); border-radius: 999px; font: 700 1rem "Quicksand", sans-serif; text-decoration: none; cursor: pointer; }
+.profile-actions button { background: #fff; color: var(--text); }
+
+.profile-section { margin-top: 32px; } 

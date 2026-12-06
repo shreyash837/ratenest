@@ -1,0 +1,25 @@
+.home { width: min(1100px, 100% - 32px); margin: 0 auto; padding: 16px 0 64px; text-align: center; }
+.hero { padding: 100px 0 80px; }
+.hero-tag { padding: 8px 16px; border: 1px solid #d9c9bb; border-radius: 999px; font-weight: 600; }
+.hero h1 { max-width: 780px; margin: 24px auto 16px; font-size: clamp(2.2rem, 6vw, 4rem); line-height: 1.25; }
+.hero mark { background: #f9c6a9; color: inherit; border-radius: 8px; padding: 0 8px; }
+.hero p { color: var(--muted); font-size: 1.2rem; margin-bottom: 32px; }
+
+.hero-cta {
+  display: inline-block;
+  padding: 15px 30px;
+  background: var(--accent);
+  color: #fff;
+  border: 2px solid var(--border);
+  border-radius: 999px;
+  box-shadow: 0 6px 0 var(--border);
+  text-decoration: none;
+  font-weight: 700;
+}
+
+.home-card { margin-top: 32px; padding: 32px; background: #fffaf5; border: 2px solid var(--border); border-radius: 20px; box-shadow: 0 5px 0 var(--border); }
+.home-card a { color: var(--accent); font-weight: 700; }
+
+.sectionCards{
+  margin-top: 200px;
+}

@@ -1,0 +1,22 @@
+.navbar {
+  position: sticky;
+  top: 16px;
+  z-index: 10;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 24px;
+  background: var(--bg);
+  border: 2px solid var(--border);
+  border-radius: 18px;
+  box-shadow: 0 4px 0 var(--border);
+}
+
+.navbar-links { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; }
+.navbar a, .navbar button { color: var(--text); text-decoration: none; font: 700 1rem "Quicksand", sans-serif; }
+.navbar .navbar-brand { font-family: "Corben", serif; font-size: 1.3rem; color: var(--accent); }
+.navbar button { padding: 8px 18px; border: 2px solid var(--border); border-radius: 999px; background: #fff; cursor: pointer; }
+
+.navbar.navbar-static { position: static; margin-top: 16px; }

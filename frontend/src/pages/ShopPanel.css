@@ -1,0 +1,6 @@
+.shop-panel { width: min(900px, 100% - 32px); margin: 0 auto; padding: 16px 0 64px; }
+.shop-card { margin-top: 20px; padding: 24px; background: #fffaf5; border: 2px solid var(--border); border-radius: 18px; box-shadow: 0 4px 0 var(--border); overflow-wrap: anywhere; }
+.shop-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; text-align: center; }
+.shop-toolbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; margin-top: 32px; }
+.shop-toolbar select { padding: 10px 14px; border: 2px solid var(--border); border-radius: 10px; }
+.rater-card { display: flex; justify-content: space-between; gap: 16px; }
